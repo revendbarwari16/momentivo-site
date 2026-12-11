@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://revendbarwari16.github.io/momentivo-site/sitemap.xml

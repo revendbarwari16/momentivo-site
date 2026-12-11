@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Momentivo</title>
+  <rect width="64" height="64" rx="14" fill="#0f2a3d"/>
+  <rect x="13" y="10" width="38" height="44" rx="6" fill="#ffd23f"/>
+  <path d="M21 45V19h6.2l4.8 10.6L36.8 19H43v26h-5.6V29.6l-4 8.6h-2.8l-4-8.6V45z" fill="#0f2a3d"/>
+  <rect x="13" y="31.25" width="38" height="1.5" fill="#0f2a3d" opacity=".55"/>
+</svg>

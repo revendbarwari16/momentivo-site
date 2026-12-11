@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found · Momentivo</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0f2a3d">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <!-- The host serves this page at any missing path, so it uses root-relative
+       links and keeps its styles inline: it looks right at /a/b/c too. -->
+  <style>
+    @font-face { font-family: "Barlow Condensed"; src: url("/assets/fonts/BarlowCondensed-SemiBold.woff") format("woff"); font-weight: 600; font-display: swap; }
+    :root { color-scheme: light; --ink:#0f2a3d; --board:#151a1f; --flap:#ffd23f; --cell:#22292f; --seam:#0d1114; --board-text:#8b98a5; --sky:#d7e8f0;
+      --display: "Barlow Condensed", "Bahnschrift SemiBold Condensed", "Bahnschrift", "Roboto Condensed", "Arial Narrow", sans-serif; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: var(--ink); color: #fff;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; font-size: 1.0625rem; line-height: 1.6; padding: 2rem 1rem; }
+    main { width: 100%; max-width: 40rem; }
+    .board { background: var(--board); border-radius: 18px; padding: 1rem; margin-bottom: 2rem; }
+    .label { color: var(--board-text); font-family: var(--display); letter-spacing: .16em; text-transform: uppercase; font-size: .95rem; margin: 0 0 .6rem; }
+    .row { display: grid; grid-template-columns: repeat(8, 1fr); gap: 4px; }
+    .cell { position: relative; aspect-ratio: .74; background: var(--cell); border-radius: 6px; color: var(--flap); font-family: var(--display);
+      font-weight: 600; font-size: clamp(1.4rem, 8vw, 3rem); display: flex; align-items: center; justify-content: center; }
+    .cell::after { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 1px; background: var(--seam); }
+    h1 { font-family: var(--display); font-weight: 600; text-transform: uppercase; line-height: 1.02; font-size: clamp(2.4rem, 9vw, 3.6rem); margin: 0 0 .4em; }
+    p { margin: 0 0 1em; }
+    .nb { color: var(--sky); border-top: 1px solid #2c4659; padding-top: 1.25rem; margin-top: 1.5rem; }
+    a { color: var(--flap); font-weight: 700; }
+    a:hover { color: #fff; }
+    a:focus-visible { outline: 3px solid var(--flap); outline-offset: 3px; border-radius: 4px; }
+    .button { display: inline-flex; align-items: center; min-height: 52px; padding: 0 1.4rem; border-radius: 16px; background: var(--flap);
+      color: var(--ink); text-decoration: none; }
+    .button:hover { background: #ffdd6b; color: var(--ink); }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="board" role="img" aria-label="Departure board: lost, gate 404">
+      <p class="label" aria-hidden="true">Gate 404</p>
+      <div class="row" aria-hidden="true">
+        <span class="cell">L</span><span class="cell">O</span><span class="cell">S</span><span class="cell">T</span><span class="cell"> </span><span class="cell">4</span><span class="cell">0</span><span class="cell">4</span>
+      </div>
+    </div>
+    <h1>This page has left the gate</h1>
+    <p>We couldn't find the page you were looking for. It may have moved, or the link may be wrong.</p>
+    <p><a class="button" href="index.html">Back to Momentivo</a></p>
+    <p>Need help? <a href="support.html">Support</a> or <a href="mailto:hello@momentivo.app">hello@momentivo.app</a></p>
+    <div class="nb" lang="nb">
+      <p><strong>Siden finnes ikke.</strong> Den kan ha flyttet, eller lenken kan være feil.</p>
+      <p><a href="no/index.html">Til forsiden på norsk</a></p>
+    </div>
+  </main>
+</body>
+</html>

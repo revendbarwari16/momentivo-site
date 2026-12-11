@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://revendbarwari16.github.io/momentivo-site/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://revendbarwari16.github.io/momentivo-site/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://revendbarwari16.github.io/momentivo-site/no/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://revendbarwari16.github.io/momentivo-site/"/>
+  </url>
+  <url>
+    <loc>https://revendbarwari16.github.io/momentivo-site/no/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://revendbarwari16.github.io/momentivo-site/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://revendbarwari16.github.io/momentivo-site/no/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://revendbarwari16.github.io/momentivo-site/"/>
+  </url>
+  <url>
+    <loc>https://revendbarwari16.github.io/momentivo-site/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://revendbarwari16.github.io/momentivo-site/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://revendbarwari16.github.io/momentivo-site/no/personvern.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://revendbarwari16.github.io/momentivo-site/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://revendbarwari16.github.io/momentivo-site/no/personvern.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://revendbarwari16.github.io/momentivo-site/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://revendbarwari16.github.io/momentivo-site/no/personvern.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://revendbarwari16.github.io/momentivo-site/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://revendbarwari16.github.io/momentivo-site/terms.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://revendbarwari16.github.io/momentivo-site/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://revendbarwari16.github.io/momentivo-site/no/vilkar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://revendbarwari16.github.io/momentivo-site/terms.html"/>
+  </url>
+  <url>
+    <loc>https://revendbarwari16.github.io/momentivo-site/no/vilkar.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://revendbarwari16.github.io/momentivo-site/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://revendbarwari16.github.io/momentivo-site/no/vilkar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://revendbarwari16.github.io/momentivo-site/terms.html"/>
+  </url>
+  <url>
+    <loc>https://revendbarwari16.github.io/momentivo-site/support.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://revendbarwari16.github.io/momentivo-site/support.html"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://revendbarwari16.github.io/momentivo-site/no/stotte.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://revendbarwari16.github.io/momentivo-site/support.html"/>
+  </url>
+  <url>
+    <loc>https://revendbarwari16.github.io/momentivo-site/no/stotte.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://revendbarwari16.github.io/momentivo-site/support.html"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://revendbarwari16.github.io/momentivo-site/no/stotte.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://revendbarwari16.github.io/momentivo-site/support.html"/>
+  </url>
+</urlset>
